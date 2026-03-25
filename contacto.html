@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Contacto</title>
+<link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+<nav class="nav">
+<a href="index.html">Home</a>
+<a href="servicios.html">Servicios</a>
+<a href="sobre-mi.html">Sobre mí</a>
+<a href="equipo.html">Equipo</a>
+<a href="contacto.html">Contacto</a>
+</nav>
+
+<div class="container contacto">
+
+<h1>AGENDAR CITA</h1>
+
+<form id="form">
+
+<input type="text" id="nombre" placeholder="Nombre" required>
+<input type="text" id="telefono" placeholder="Teléfono" required>
+<input type="date" id="fecha" required>
+
+<button type="submit">Agendar</button>
+
+</form>
+
+</div>
+
+<footer>
+Jose Balam y Saul Aldaz
+</footer>
+
+<script>
+
+const url = "https://script.google.com/macros/s/AKfycbzWeWCkL5q89C9eZ8G4-_awZ_Pvp4MUAr43iEMtsuIF0xS2NzGsiwRhuonQWU8LNks02Q/exec";
+
+document.getElementById("form").addEventListener("submit", function(e){
+
+e.preventDefault();
+
+const datos = {
+nombre: document.getElementById("nombre").value,
+telefono: document.getElementById("telefono").value,
+fecha: document.getElementById("fecha").value
+};
+
+fetch(url,{
+method:"POST",
+body: JSON.stringify(datos)
+})
+.then(res => res.text())
+.then(data=>{
+alert("Cita registrada correctamente");
+document.getElementById("form").reset();
+})
+.catch(error=>{
+alert("Error al enviar");
+console.log(error);
+});
+
+});
+
+</script>
+
+</body>
+</html>

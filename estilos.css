@@ -1,0 +1,80 @@
+html, body{
+height:100%;
+margin:0;
+display:flex;
+flex-direction:column;
+font-family: 'Open Sans', sans-serif;
+}
+
+.container{
+flex:1;
+}
+
+.nav{
+background:#2a292b;
+padding:15px;
+text-align:center;
+}
+
+.nav a{
+color:white;
+margin:0 10px;
+text-decoration:none;
+}
+
+.nav a:active{
+color:#370e96;
+}
+
+.container{
+padding:40px;
+text-align:center;
+}
+
+
+.home{background:#f6f3fa;}
+.servicios{background:#f6f3fa;}
+.sobre{background:#f6f3fa;}
+.equipo{background:#f6f3fa;}
+.contacto{background:#f6f3fa;}
+
+.img{
+width:300px;
+margin:20px;
+}
+
+
+.contenido{
+display:flex;
+justify-content:center;
+align-items:center;
+gap:30px;
+}
+
+.btn{
+display:inline-block;
+padding:10px;
+background:#370e96;
+color:white;
+margin:10px;
+text-decoration:none;
+border-radius: 30px;
+}
+
+.card{
+margin:20px;
+}
+
+.card img{
+width:200px;
+height:200px;
+object-fit:cover;
+border-radius:10px;
+}
+
+footer{
+background:#370e96;
+color:white;
+text-align:center;
+padding:15px;
+}
